@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentimeter embed-test</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            color: #333;
+        }
+        h1 { font-size: 1.4rem; }
+        p { color: #555; }
+        .embed-container {
+            margin: 1.5rem 0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mentimeter embed-test</h1>
+    <p>Tester om "View results" fungerer utenfor Canvas.</p>
+
+    <div class="embed-container">
+        <iframe
+            width="100%"
+            height="400"
+            src="https://www.menti.com/alabns51awcr"
+            frameborder="0"
+            allow="fullscreen">
+        </iframe>
+    </div>
+
+    <p><small>Testet: <script>document.write(new Date().toLocaleDateString('no-NO'))</script></small></p>
+</body>
+</html>
